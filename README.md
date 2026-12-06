@@ -60,5 +60,3 @@ jupyter lab
 ```
 
 Откройте `Superstore.ipynb` и выполните Restart Kernel and Run All Cells. Для Windows команда активации окружения: `.venv\Scripts\activate`.
-
-Tableau-дашборд пока не входит в проект; его можно добавить отдельным этапом.
